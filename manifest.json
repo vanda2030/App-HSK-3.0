@@ -1,0 +1,17 @@
+{
+  "name": "HSK 3.0 ចិន–ខ្មែរ",
+  "short_name": "HSK 3.0",
+  "description": "រៀនពាក្យ HSK 3.0 ចិន–ខ្មែរ ស្តាប់សំឡេង ហាត់សរសេរ និងតេស្ត",
+  "lang": "km",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F3F4FD",
+  "theme_color": "#5B3FD9",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
