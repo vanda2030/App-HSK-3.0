@@ -1,6 +1,6 @@
 /* Service worker: makes the app installable and keeps the app shell, fonts and stroke data in the cache.
    Change VERSION whenever you upload new files, so phones drop the old cache. */
-var VERSION = "hsk-pwa-v5";
+var VERSION = "hsk-pwa-v7";
 var SHELL = ["./", "index.html", "config.js", "api.js", "pwa.js", "manifest.json",
   "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
 
