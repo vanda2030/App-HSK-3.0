@@ -600,6 +600,9 @@ nav{position:static;transform:none;width:auto}
 /* header account chip: only the round initial (name and role are shown in the profile panel) */
 .uchip{padding:3px;gap:0;max-width:none;border-radius:50%}
 .uchip .utx{display:none}
+/* hide all scrollbars (scrolling by touch, wheel and keyboard still works) */
+html,body,*{scrollbar-width:none!important;-ms-overflow-style:none}
+html::-webkit-scrollbar,body::-webkit-scrollbar,*::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
 /* admin button: gear icon only (the word stays for screen readers) */
 .srx{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #admb{padding:0;width:38px;min-width:38px;justify-content:center}

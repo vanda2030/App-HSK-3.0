@@ -3,4 +3,4 @@
    ដាក់ URL នៃ Apps Script Web app របស់អ្នក (ចប់ដោយ /exec)
    Paste your Apps Script Web app URL here (it ends with /exec)
    ============================================================ */
-window.HSK_API_URL = "https://script.google.com/macros/s/AKfycbx-uG3OCG-Gkf1fD2UAAez-l5EA2_oWCoVJZ2JVsHhtMUGNRpFsyQRNDMuJ17Db5_QfmA/exec";
+window.HSK_API_URL = "https://script.google.com/macros/s/AKfycbyyKWdBcqwWnBzQT1AAge4VDy1JRZc8zLM_cCqpxXNcTc6zBR6qYoB1lmMWVvuLuzxj0A/exec";
